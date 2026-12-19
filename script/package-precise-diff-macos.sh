@@ -21,8 +21,7 @@ unset DESKTOP_SKIP_PACKAGE
 # Use the standalone renderer, not the development webpack server. Package
 # with the development bundle ID and ad-hoc signature, alongside the official app.
 npm run compile:prod
-NODE_ENV=development ./node_modules/.bin/ts-node \
-  -P script/tsconfig.json script/build.ts
+npm run build:bundle:dev
 
 app_name='GitHub Desktop-dev.app'
 bundle="dist/GitHub Desktop-dev-darwin-${arch}/${app_name}"

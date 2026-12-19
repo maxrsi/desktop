@@ -3,7 +3,7 @@ name: Precise Diff macOS package
 on:
   push:
     branches:
-      - custom/release-4.0.1-precise-diff
+      - custom/release-4.0.1-precise-diff-macos
   workflow_dispatch:
 
 permissions:
